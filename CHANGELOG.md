@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.3](https://github.com/Project-Colony/Grape/compare/v0.5.2...v0.5.3) (2026-12-23)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group across 1 directory with 65 updates ([#84](https://github.com/Project-Colony/Grape/issues/84)) ([2ab279a](https://github.com/Project-Colony/Grape/commit/2ab279a1afa55e345802f026d31ecb964426e958))
+* **deps:** update serde_json to 1.0.157 and replace yanked crates ([#80](https://github.com/Project-Colony/Grape/issues/80)) ([03971d8](https://github.com/Project-Colony/Grape/commit/03971d89518346b10aa9af89071962cefea2d9b8))
+* **deps:** update tray-icon to 0.27 ([#81](https://github.com/Project-Colony/Grape/issues/81)) ([a093dc9](https://github.com/Project-Colony/Grape/commit/a093dc9f3db4b25af0d14c593d2788805c47e46c))
+
 ## [0.5.2](https://github.com/Project-Colony/Grape/compare/v0.5.1...v0.5.2) (2026-11-24)
 
 
