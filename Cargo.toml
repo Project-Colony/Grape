@@ -11,7 +11,7 @@ rust-version = "1.100"
 
 [dependencies]
 iced = { version = "0.14.0", features = ["advanced", "image", "tokio"] }
-lofty = "0.25.5"
+lofty = "0.26.0"
 rodio = "0.23.0"
 biquad = "0.6.0"
 serde = { version = "1.0.229", features = ["derive"] }
