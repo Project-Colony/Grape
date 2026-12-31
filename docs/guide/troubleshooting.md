@@ -114,8 +114,9 @@ They are off until *Advanced shortcuts* is enabled. After that:
   key. Depending on the compositor, this either fails outright or silently
   never fires.
 - **macOS** needs Grape to hold accessibility permission.
-- **Windows** will not deliver a hotkey another application has already
-  claimed; `Ctrl`+`Alt`+`P` is a popular choice.
+- **Windows** and **macOS** refuse a hotkey another application has already
+  claimed; `Ctrl`+`Alt`+`P` is a popular choice. If one of the three is
+  refused, Grape registers none of them and logs a warning.
 
 The bindings are fixed at `Ctrl`+`Alt`+`P` / `→` / `←` and cannot be changed.
 

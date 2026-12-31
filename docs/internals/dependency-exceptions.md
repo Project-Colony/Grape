@@ -66,7 +66,7 @@ a user opens.
   Re-check when iced and winit release versions whose font stack has moved to
   another parser.
 - **RUSTSEC-2024-0436, `paste` 1.0.15.** A proc-macro. Used by `lofty` (a
-  direct dependency, still on it in its latest release, 0.25.5), `metal`
+  direct dependency, still on it in its latest release, 0.26.0), `metal`
   (under `wgpu-hal`) and `rav1e` (under `ravif`, through `image`, under
   iced). Re-check when `lofty` releases a version without it; the other two
   follow wgpu and `image`.
