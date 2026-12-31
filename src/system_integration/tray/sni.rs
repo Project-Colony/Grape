@@ -111,17 +111,17 @@ pub fn build_tray(quit_label: &str) -> Result<TrayState, IntegrationError> {
         actions: sender,
         quit_label: quit_label.to_owned(),
     }
-        // Grape writes its own XDG autostart entry, so it routinely starts
-        // before the panel owns `org.kde.StatusNotifierWatcher`. Without this,
-        // that race is a hard error ksni never retries and Grape never retries
-        // either, leaving no icon for the whole session while the setting still
-        // reads as enabled. With it, the failure is soft: the service loop
-        // starts anyway and re-registers when the watcher appears. The cost is
-        // that a system with no SNI host at all now yields no icon and no
-        // error, which is the better trade for a race we cause ourselves.
-        .assume_sni_available(true)
-        .spawn()
-        .map_err(|err| IntegrationError::new(format!("Tray icon error: {err}")))?;
+    // Grape writes its own XDG autostart entry, so it routinely starts
+    // before the panel owns `org.kde.StatusNotifierWatcher`. Without this,
+    // that race is a hard error ksni never retries and Grape never retries
+    // either, leaving no icon for the whole session while the setting still
+    // reads as enabled. With it, the failure is soft: the service loop
+    // starts anyway and re-registers when the watcher appears. The cost is
+    // that a system with no SNI host at all now yields no icon and no
+    // error, which is the better trade for a race we cause ourselves.
+    .assume_sni_available(true)
+    .spawn()
+    .map_err(|err| IntegrationError::new(format!("Tray icon error: {err}")))?;
     Ok(TrayState {
         handle,
         actions,
