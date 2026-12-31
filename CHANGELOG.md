@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.4](https://github.com/Project-Colony/Grape/compare/v0.5.3...v0.5.4) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump lofty to 0.26 and global-hotkey to 0.11 ([#94](https://github.com/Project-Colony/Grape/issues/94)) ([a3fc069](https://github.com/Project-Colony/Grape/commit/a3fc069cd3c630e19106862144dbd568e64f6383))
+* **deps:** update zbus and zvariant for three security advisories ([#91](https://github.com/Project-Colony/Grape/issues/91)) ([3594413](https://github.com/Project-Colony/Grape/commit/35944137f026b26d270672e06fe49c3df9a4900c))
+
 ## [0.5.3](https://github.com/Project-Colony/Grape/compare/v0.5.2...v0.5.3) (2026-12-23)
 
 
